@@ -1,3 +1,4 @@
+@charset "utf-8";
 :root {
   --font-body: "Open Sans";
   --font-title: "Besley* Narrow";
@@ -13,56 +14,56 @@
 
 @font-face {
   font-family: Open Sans;
-  src: url("../fonts/OpenSans-Regular-webfont.woff");
+  src: url("/fonts/OpenSans-Regular-webfont.woff");
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: Open Sans;
-  src: url("../fonts/OpenSans-RegularItalic-webfont.woff");
+  src: url("/fonts/OpenSans-RegularItalic-webfont.woff");
   font-weight: normal;
   font-style: italic;
 }
 
 @font-face {
   font-family: Open Sans;
-  src: url("../fonts/OpenSans-Bold-webfont.woff");
+  src: url("/fonts/OpenSans-Bold-webfont.woff");
   font-weight: bold;
   font-style: normal;
 }
 
 @font-face {
   font-family: Open Sans;
-  src: url("../fonts/OpenSans-BoldItalic-webfont.woff");
+  src: url("/fonts/OpenSans-BoldItalic-webfont.woff");
   font-weight: bold;
   font-style: italic;
 }
 
 @font-face {
   font-family: Besley\* Narrow;
-  src: url("../fonts/BesleyNarrow-Book.woff");
+  src: url("/fonts/BesleyNarrow-Book.woff");
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: Besley\* Narrow;
-  src: url("../fonts/BesleyNarrow-Italic.woff");
+  src: url("/fonts/BesleyNarrow-Italic.woff");
   font-weight: normal;
   font-style: italic;
 }
 
 @font-face {
   font-family: Besley\* Narrow;
-  src: url("../fonts/BesleyNarrow-Bold.woff");
+  src: url("/fonts/BesleyNarrow-Bold.woff");
   font-weight: bold;
   font-style: normal;
 }
 
 @font-face {
   font-family: Besley\* Narrow;
-  src: url("../fonts/BesleyNarrow-BoldItalic.woff");
+  src: url("/fonts/BesleyNarrow-BoldItalic.woff");
   font-weight: bold;
   font-style: italic;
 }
@@ -416,12 +417,17 @@ nav li a span {
 @page {
   margin-top: 20mm;
   margin-bottom: 30mm;
-  margin-left: 50mm;
-  margin-right: 50mm;
+  margin-left: 30mm;
+  margin-right: 30mm;
   size: 216mm 279mm;
 }
 
+section {
+  margin-left: 20mm;
+  margin-right: 20mm;
+}
+
 figure {
-  width: 130%;
-  margin: 5mm -15%;
+  width: calc(100% + 40mm);
+  margin: 5mm 0 5mm -20mm;
 }
