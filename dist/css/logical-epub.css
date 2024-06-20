@@ -309,7 +309,7 @@ template, [hidden] {
   margin-bottom: 4em;
 }
 
-li.toc-chapter {
+.toc-part a:not(.toc-chapter a) {
   border-bottom: 1px solid #000;
 }
 
@@ -386,28 +386,33 @@ h1, h2, h3, h4, h5 {
   font-weight: normal;
 }
 
-.chapter-number + h1.component-title {
+.chapter-number + h1.component-title, .part-number + h1.component-title {
   display: inline;
 }
 
-.chapter-number:after {
+.part {
+  break-after: page;
+  break-before: page;
+}
+
+.part-number:after, .chapter-number:after {
   content: ". ";
   font-family: Besley;
 }
 
-.chapter header, .title-page header {
+.chapter header, .part header, .title-page header {
   text-align: center;
   margin: 8em 0 0;
 }
 
-.chapter-number {
+.chapter-number, .part-number {
   text-align: center;
   font-family: Besley;
   font-size: 2.8em;
   font-weight: 400;
 }
 
-.chapter header h1, .title-page header h1 {
+.chapter header h1, .title-page header h1, .part header h1 {
   text-align: center;
   font-size: 2.8em;
   font-weight: 400;
