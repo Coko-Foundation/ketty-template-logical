@@ -160,6 +160,15 @@ header + h2, h1 + h2, h2 + h3, h3 + h4 {
   }
 }
 
+section.part {
+  page: part;
+}
+
+@page part {
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
 body {
   font-family: var(--font-body);
   color: var(--color-black);
@@ -214,14 +223,18 @@ header > .chapter-number, header > h1 {
   display: inline;
 }
 
-.chapter-number {
+.chapter-number, .part-number {
   font-family: var(--font-title);
   font-size: var(--font-size-h1);
   line-height: 1;
 }
 
-.chapter-number:after {
+.part-number:after, .chapter-number:after {
   content: ". ";
+}
+
+.part header {
+  margin-top: 2em;
 }
 
 .running-left {
@@ -382,14 +395,27 @@ nav li[data-split-to] {
   margin: 2.5mm 5mm;
 }
 
-#toc-ol {
+nav ol {
+  margin-left: 2ch;
   padding: 0;
+  list-style-position: inside;
 }
 
-.toc-chapter {
+.toc-body {
+  margin: 2.5mm 0;
+}
+
+.toc-part {
+  margin-top: 3ch;
+  margin-bottom: 1ch;
+}
+
+.toc-part a:not(.toc-chapter a) {
   border-bottom: 1px solid var(--color-black);
-  margin: 2.5mm 5mm;
-  list-style-position: inside;
+}
+
+.toc-part + .toc-chapter {
+  margin-top: 5mm !important;
 }
 
 .toc-body a {
