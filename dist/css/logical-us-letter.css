@@ -161,14 +161,35 @@ header + h2, h1 + h2, h2 + h3, h3 + h4 {
 }
 
 section.part {
-  page: part;
+  page : part;
+  break-before: right;
 }
-
 @page part {
-  border-top: 1px solid #000;
-  border-bottom: 1px solid #000;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  @bottom-center {content: none;}
 }
-
+.title-page {
+  page: page-titre;
+}
+@page page-titre {
+  @top-center { content: none;}
+  @bottom-center {content: none;}
+}
+.copyrights-page {
+  page: copyrights;
+}
+@page copyrights {
+  @top-center { content: none;}
+  @bottom-center {content: none;}
+}
+.toc{
+  page: toc;
+}
+@page toc {
+  @top-center { content: none;}
+  @bottom-center {content: none;}
+}
 body {
   font-family: var(--font-body);
   color: var(--color-black);
@@ -361,14 +382,6 @@ ol li::marker {
 .copyrights-page p {
   -webkit-hyphens: none;
   hyphens: none;
-}
-
-.toc {
-  page: toc-page;
-}
-
-@page toc {
-  color: #030303;
 }
 
 .toc nav {
