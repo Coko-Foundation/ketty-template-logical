@@ -22,6 +22,9 @@
         "trimSize": "5.5x8.5",
         "file": "logical-digest.css"
       }
-    ]
+    ],
+    "web": {
+      "file": "logical-web.css"
+    }
   }
 }
