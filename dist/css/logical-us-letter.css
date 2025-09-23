@@ -418,8 +418,24 @@ nav ol {
   margin: 2.5mm 0;
 }
 
+#toc-ol {
+  counter-reset: chapterCounter;
+}
+
+#toc-ol .toc-unnumbered::marker,
+#toc-ol .toc-part::marker {
+  content: '';
+}
+
+#toc-ol .toc-chapter {
+  counter-increment: chapterCounter;
+}
+#toc-ol .toc-chapter::marker {
+  content: counter(chapterCounter) ". ";
+}
+
 .toc-part {
-  margin-top: 3ch;
+  margin-top: 2ch;
   margin-bottom: 1ch;
 }
 
