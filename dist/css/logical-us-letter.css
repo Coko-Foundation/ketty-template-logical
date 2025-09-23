@@ -250,7 +250,7 @@ header > .chapter-number, header > h1 {
   line-height: 1;
 }
 
-.part-number:after, .chapter-number:after {
+.chapter-number:after {
   content: ". ";
 }
 
