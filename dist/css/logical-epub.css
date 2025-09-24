@@ -337,6 +337,10 @@ nav li::marker {
   margin-bottom: 1em;
 }
 
+#toc-ol li {
+  list-style-type: none;
+}
+
 html {
   font-kerning: normal;
   font-variant-ligatures: none;
